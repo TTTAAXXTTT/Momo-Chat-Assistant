@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.release-*/
+*.blockmap
+*.vault
+*.log
+*.sqlite*
+*.key
+.env*
+vendor/
+__pycache__/
+*.pyc

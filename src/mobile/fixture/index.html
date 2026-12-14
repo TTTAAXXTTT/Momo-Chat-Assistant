@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>聊然验收</title>
+  <link rel="stylesheet" href="./chat.css">
+  <script defer src="./chat.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="liaoran-chat-title">安卓回环测试</h1>
+      <p id="liaoran-thread"></p>
+      <p id="liaoran-last-role" aria-label="最新消息方"></p>
+    </header>
+    <section aria-label="收到的消息">
+      <h2>收到的消息</h2>
+      <p id="liaoran-inbound-id" hidden></p>
+      <p class="bubble" id="liaoran-inbound-body" hidden></p>
+    </section>
+    <section aria-label="已发送的消息">
+      <h2>已发送的消息</h2>
+      <p id="liaoran-sent-count"></p>
+      <p id="liaoran-last-sent-id" hidden></p>
+      <p class="bubble self" id="liaoran-last-sent" hidden></p>
+    </section>
+    <form id="liaoran-composer">
+      <label for="liaoran-draft">测试回复草稿</label>
+      <textarea id="liaoran-draft" rows="3" maxlength="500" autocomplete="off" spellcheck="false"></textarea>
+      <button id="liaoran-send" type="submit">发送测试消息</button>
+      <p id="liaoran-status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

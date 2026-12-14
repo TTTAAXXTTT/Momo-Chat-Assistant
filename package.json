@@ -1,0 +1,77 @@
+{
+  "name": "momo-liaoran",
+  "version": "1.0.0",
+  "description": "聊然陌陌免激活版，Windows 聊天辅助工作台",
+  "author": "Liaoran",
+  "private": true,
+  "main": "src/main/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/core.test.cjs tests/mobile-session.test.cjs tests/momo-monitor.test.cjs tests/momo-acceptance.test.cjs tests/momo-history.test.cjs tests/momo-nearby.test.cjs",
+    "test:live": "node tests/live.cjs",
+    "test:ui": "node tests/ui.cjs",
+    "test:android:bridge": "python -B -m unittest discover -s tests -p *bridge_test.py",
+    "test:android:e2e": "node tests/mobile-e2e.cjs",
+    "dist": "node scripts/release.cjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "1.0.0",
+    "tesseract.js": "7.0.0"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.27.1"
+  },
+  "overrides": {
+    "app-builder-lib": {
+      "minimatch@9": "11.0.10",
+      "minimatch@10": "11.0.10",
+      "tar@7": "8.0.5"
+    }
+  },
+  "build": {
+    "appId": "work.liaoran.momo.community",
+    "productName": "聊然陌陌",
+    "executableName": "LiaoranMomo",
+    "artifactName": "Liaoran-Momo-Setup-${version}-${arch}.${ext}",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/android-python",
+        "to": "android-python",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**",
+          "!**/*.{pyc,pyo,log,db,sqlite,sqlite3,vault}",
+          "!**/.env",
+          "!**/.env.*",
+          "!**/liaoran.key"
+        ]
+      }
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    }
+  }
+}

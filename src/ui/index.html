@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>聊然陌陌 · 聊天工作台</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./momo-history.js" defer></script>
+  <script src="./momo-nearby.js" defer></script>
+  <script src="./mobile.js" defer></script>
+  <script src="./author-trial.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="appbar">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><div>聊然陌陌 <small>聊天工作台</small></div></div>
+    <nav aria-label="主导航">
+      <button id="overview-nav" class="nav-button" aria-current="page">总览</button>
+      <button id="work-nav" class="nav-button">工作台</button>
+      <button id="knowledge-nav" class="nav-button">沟通知识</button>
+      <button id="mobile-nav" class="nav-button">安卓自动会话</button>
+    </nav>
+    <div class="top-status">
+      <span class="status-dot"></span>本地保存
+      <button id="author-contact" class="author-contact" type="button" data-author-trial aria-haspopup="dialog">作者QQ：<span id="author-qq">230154231</span></button>
+      <button id="settings" class="subtle">AI 设置</button>
+    </div>
+  </header>
+  <main id="root" aria-label="主内容"></main>
+  <dialog id="modal" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button id="close-modal" class="icon-button" aria-label="关闭">×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

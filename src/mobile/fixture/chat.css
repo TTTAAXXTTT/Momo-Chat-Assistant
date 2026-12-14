@@ -1,0 +1,16 @@
+* { box-sizing:border-box; }
+body { margin:0; background:#edf2f2; color:#172720; font:16px/1.5 system-ui,sans-serif; }
+main { max-width:480px; margin:auto; padding:18px; }
+header { padding-bottom:8px; border-bottom:1px solid #c8d5d0; }
+h1 { margin:0; font-size:21px; }
+h2 { margin:0 0 4px; font-size:15px; }
+p { margin:0 0 5px; }
+section,form { margin-top:12px; background:white; border:1px solid #d2dfd9; border-radius:12px; padding:12px; }
+.bubble { padding:9px 12px; margin:0; border-radius:4px 12px 12px 12px; background:#edf2f2; overflow-wrap:anywhere; }
+.self { background:#dcf0e7; }
+form { display:grid; gap:8px; }
+label { font-weight:650; }
+button, textarea { font:inherit; padding:8px 10px; border-radius:8px; }
+textarea { width:100%; border:1px solid #acc1b6; }
+button { min-height:42px; background:#14604c; border:1px solid #14604c; color:white; font-weight:650; }
+#liaoran-status:empty { display:none; }

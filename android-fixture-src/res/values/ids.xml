@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="chat_title" type="id" />
+    <item name="thread_identity" type="id" />
+    <item name="inbound_id" type="id" />
+    <item name="inbound_body" type="id" />
+    <item name="draft" type="id" />
+    <item name="send" type="id" />
+    <item name="sent_count" type="id" />
+    <item name="last_outgoing_id" type="id" />
+    <item name="last_outgoing_body" type="id" />
+    <item name="last_role" type="id" />
+    <item name="status" type="id" />
+</resources>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "listening", "name": "积极倾听", "category": "积极倾听与共情",
+    "source": "The Relative Effectiveness of Active Listening in Initial Interactions (2014)",
+    "authors": "Harry Weger Jr., Gina Castle Bell, Elizabeth M. Minei, Melissa C. Robinson",
+    "url": "https://doi.org/10.1080/10904018.2013.813234", "grade": "A",
+    "conclusion": "初次互动实验中，积极倾听条件下的参与者感觉更被理解。实施时先回应一个具体情绪或经历，再判断是否需要追问。",
+    "applies": "对方讲述经历、失落或疲惫时", "notFor": "紧急事件、明确想暂停交流时",
+    "ethics": "使用试探性措辞，承认理解可能有偏差。", "example": "来回改了三次，听起来是真够累的。",
+    "tags": ["疲惫","情绪","失落","分享","经历","工作","委屈","累","焦虑"]
+  },
+  {
+    "id": "disclosure", "name": "自我披露与舒适边界", "category": "自我披露",
+    "source": "Self-disclosure and liking: A meta-analytic review (1994)",
+    "authors": "Nancy L. Collins, Lynn Carol Miller",
+    "url": "https://labs.psych.ucsb.edu/collins/nancy/UCSB_Close_Relationships_Lab/Publications_files/Collins%20and%20Miller%2C%201994.pdf", "grade": "S",
+    "conclusion": "汇总研究发现自我披露与喜欢存在双向联系，结果受情境、研究设计等因素影响。",
+    "applies": "有明确兴趣时分享用户自己已经确认的经历", "notFor": "对方拒绝话题、开场询问隐私时",
+    "ethics": "尊重对方是否继续的选择，经历必须来自用户档案或本人已发消息。", "example": "你说的那段挺有意思，我可以聊聊我之前参加的读书会。",
+    "tags": ["兴趣","经历","互相","分享","隐私","边界","拒绝","不想聊"]
+  },
+  {
+    "id": "grounding", "name": "对话共同基础", "category": "沟通学",
+    "source": "Grounding in Communication (1991)",
+    "authors": "Herbert H. Clark, Susan E. Brennan",
+    "url": "https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf", "grade": "B",
+    "conclusion": "交流者一起建立足够当前任务使用的共同理解，文字媒介改变了澄清与修复误解的成本。",
+    "applies": "多个话题、承接旧话题、观点不同时", "notFor": "证据不足时推断隐藏动机",
+    "ethics": "只使用双方已经表达的共同信息。", "example": "你说的是上次提过的那家店吧？原来它搬到河边了。",
+    "tags": ["话题","问题","共识","上下文","分歧","误会","上次","再次","多个"]
+  },
+  {
+    "id": "impressions", "name": "第一印象与归因", "category": "社会心理学",
+    "source": "Forming Impressions of Personality (1946)",
+    "authors": "Solomon E. Asch",
+    "url": "https://doi.org/10.1037/h0055756", "grade": "B",
+    "conclusion": "经典实验发现特征组合及呈现顺序会影响对人物的整体印象。将这类实验应用于文字聊天时应保留判断。",
+    "applies": "短回复、刚认识、长时间未回复时", "notFor": "基于一句话给对方评价人格或推断关系意愿",
+    "ethics": "描述可见行为并明确不确定。", "example": "对方只回了一个字，当前没有足够线索判断心情。",
+    "tags": ["简短","冷淡","嗯","未回复","间隔","不确定","初识","停顿"]
+  },
+  {
+    "id": "space", "name": "亲近程度与个人空间", "category": "依恋理论",
+    "source": "Romantic Love Conceptualized as an Attachment Process (1987)",
+    "authors": "Cindy Hazan, Phillip Shaver",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3572722/", "grade": "B",
+    "conclusion": "早期问卷研究将依恋理论拓展到成人亲密体验。主动留出空间是产品沟通原则，单次聊天没有足够依据用于依恋分类。",
+    "applies": "沟通距离、需要暂停或对方表达边界时", "notFor": "从简短对话推断依恋型或作心理诊断",
+    "ethics": "不要诱导依赖。明确拒绝后停止推动话题。", "example": "好，先聊到这儿。晚安。",
+    "tags": ["暂停","拒绝","边界","空间","忙","结束","晚安","不想聊"]
+  },
+  {
+    "id": "responsiveness", "name": "回应性与熟悉程度", "category": "关系发展",
+    "source": "Intimacy as an Interpersonal Process (1998)",
+    "authors": "Jean-Philippe Laurenceau, Lisa Feldman Barrett, Paula R. Pietromonaco",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9599440/", "grade": "A",
+    "conclusion": "日记研究发现主观感到对方有回应，与自我披露和单次互动中的亲密感有关。",
+    "applies": "观察多轮的实际交流和协作意愿", "notFor": "评价关系成功率、估计对方吸引力",
+    "ethics": "对方意愿以明确表达为准，关系阶段由用户决定。", "example": "先接住对方刚分享的那件事，话题到这里结束也可以。",
+    "tags": ["关系","阶段","熟悉","回应","共同","兴趣","复盘","信任"]
+  }
+]
